@@ -1,0 +1,6 @@
+[submodule "S-GAN"]
+	path = S-GAN
+	url = https://github.com/ahmed-226/S-GAN.git
+[submodule "SCNet"]
+	path = SCNet
+	url = https://github.com/ahmed-226/SCNet.git
